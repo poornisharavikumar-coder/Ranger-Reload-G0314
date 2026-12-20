@@ -45,3 +45,6 @@ Explain the second level objectives.
 
 ## Phase 4: Document HUD
 Explain the score and timer display.
+
+## Phase 4: Add gameplay guidance
+Add guidance for playing and testing.
