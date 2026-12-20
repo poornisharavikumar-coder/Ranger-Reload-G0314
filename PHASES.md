@@ -52,3 +52,6 @@ Document gameplay testing steps.
 
 ## Phase 5: Final review
 Document the final project review.
+
+## Phase 5: Document improvements
+Document possible future improvements.
