@@ -49,3 +49,6 @@ Document restart and replay behaviour.
 
 ## Phase 4: Plan testing
 Document gameplay testing steps.
+
+## Phase 5: Final review
+Document the final project review.
