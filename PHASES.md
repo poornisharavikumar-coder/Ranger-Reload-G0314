@@ -37,3 +37,6 @@ Document the beginner level design.
 
 ## Phase 3: Plan level two
 Document the second level design.
+
+## Phase 3: Plan difficulty
+Document level difficulty progression.
