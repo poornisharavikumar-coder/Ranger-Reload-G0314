@@ -48,3 +48,6 @@ Explain the score and timer display.
 
 ## Phase 4: Add gameplay guidance
 Add guidance for playing and testing.
+
+## Phase 5: Add project summary
+Add the final project summary.
