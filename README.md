@@ -42,3 +42,6 @@ Explain the first level objectives.
 
 ## Phase 3: Document level two
 Explain the second level objectives.
+
+## Phase 4: Document HUD
+Explain the score and timer display.
