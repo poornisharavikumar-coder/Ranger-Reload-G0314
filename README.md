@@ -30,3 +30,6 @@ Document the Ranger Reload game concept.
 
 ## Phase 1: Document controls
 Document the player controls and instructions.
+
+## Phase 2: Explain energy pulses
+Explain how energy pulses work.
