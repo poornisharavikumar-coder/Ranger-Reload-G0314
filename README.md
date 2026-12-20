@@ -33,3 +33,6 @@ Document the player controls and instructions.
 
 ## Phase 2: Explain energy pulses
 Explain how energy pulses work.
+
+## Phase 2: Explain scoring
+Document the scoring system.
