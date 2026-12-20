@@ -25,3 +25,6 @@ Plan the five development phases.
 
 ## Phase 2: Plan energy system
 Plan the abstract energy charge system.
+
+## Phase 2: Plan target waves
+Document target wave progression.
