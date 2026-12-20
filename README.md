@@ -24,3 +24,6 @@ HTML5, CSS3, JavaScript, Canvas API, Git and GitHub.
 
 ## Project ID
 G0314
+
+## Phase 1: Document game concept
+Document the Ranger Reload game concept.
