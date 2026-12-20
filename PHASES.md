@@ -31,3 +31,6 @@ Document target wave progression.
 
 ## Phase 2: Plan player feedback
 Document visual and gameplay feedback.
+
+## Phase 3: Plan level one
+Document the beginner level design.
