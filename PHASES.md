@@ -16,3 +16,6 @@ Timer, score, collision, pause and win/lose states.
 Restart, testing, responsive design and documentation.
 
 The project is designed as a small two-level browser game.
+
+## Phase 1: Define project objectives
+Define the game objectives and project scope.
