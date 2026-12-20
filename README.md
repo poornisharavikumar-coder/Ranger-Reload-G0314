@@ -51,3 +51,6 @@ Add guidance for playing and testing.
 
 ## Phase 5: Add project summary
 Add the final project summary.
+
+## Phase 5: Add completion notes
+Add project completion notes.
