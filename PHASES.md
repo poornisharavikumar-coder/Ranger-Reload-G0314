@@ -46,3 +46,6 @@ Document countdown and time management.
 
 ## Phase 4: Plan restart system
 Document restart and replay behaviour.
+
+## Phase 4: Plan testing
+Document gameplay testing steps.
