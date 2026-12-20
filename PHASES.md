@@ -19,3 +19,6 @@ The project is designed as a small two-level browser game.
 
 ## Phase 1: Define project objectives
 Define the game objectives and project scope.
+
+## Phase 1: Plan game structure
+Plan the five development phases.
