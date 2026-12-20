@@ -40,3 +40,6 @@ Document the second level design.
 
 ## Phase 3: Plan difficulty
 Document level difficulty progression.
+
+## Phase 4: Plan timer system
+Document countdown and time management.
