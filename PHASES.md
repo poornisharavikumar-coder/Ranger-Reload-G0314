@@ -34,3 +34,6 @@ Document visual and gameplay feedback.
 
 ## Phase 3: Plan level one
 Document the beginner level design.
+
+## Phase 3: Plan level two
+Document the second level design.
