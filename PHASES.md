@@ -43,3 +43,6 @@ Document level difficulty progression.
 
 ## Phase 4: Plan timer system
 Document countdown and time management.
+
+## Phase 4: Plan restart system
+Document restart and replay behaviour.
