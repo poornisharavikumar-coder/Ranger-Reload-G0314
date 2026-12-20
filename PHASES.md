@@ -28,3 +28,6 @@ Plan the abstract energy charge system.
 
 ## Phase 2: Plan target waves
 Document target wave progression.
+
+## Phase 2: Plan player feedback
+Document visual and gameplay feedback.
