@@ -27,3 +27,6 @@ G0314
 
 ## Phase 1: Document game concept
 Document the Ranger Reload game concept.
+
+## Phase 1: Document controls
+Document the player controls and instructions.
