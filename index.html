@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ranger Reload - G0314</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>⚡ Ranger Reload</h1>
+  <p>Manage your energy. Clear the waves. Complete the mission.</p>
+</header>
+
+<main>
+  <section class="hud">
+    <div>LEVEL <strong id="level">1</strong></div>
+    <div>SCORE <strong id="score">0</strong></div>
+    <div>TIME <strong id="timer">60</strong></div>
+    <div>ENERGY <strong id="ammo">6 / 6</strong></div>
+    <div>WAVE <strong id="wave">1</strong></div>
+  </section>
+
+  <section class="energy-panel">
+    <span>Energy charge</span>
+    <div class="bar"><div id="energyFill"></div></div>
+    <span id="status">Ready</span>
+  </section>
+
+  <canvas id="game" width="900" height="520">
+    Your browser does not support Canvas.
+  </canvas>
+
+  <div class="controls">
+    <button id="reloadButton">Recharge (R)</button>
+    <button id="pauseButton">Pause (P)</button>
+    <button id="restartButton">Restart</button>
+  </div>
+
+  <p class="instructions">
+    Move: WASD / Arrow Keys | Space: Energy Pulse |
+    R: Recharge | P: Pause
+  </p>
+
+  <div id="overlay" class="overlay">
+    <div class="message">
+      <h2 id="messageTitle">Ranger Reload</h2>
+      <p id="messageText">Manage your energy and clear the glowing target waves.</p>
+      <button id="messageButton">Start Game</button>
+    </div>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

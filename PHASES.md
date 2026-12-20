@@ -1,0 +1,18 @@
+﻿# Ranger Reload - Five Development Phases
+
+## Phase 1 - Foundation
+Project setup, HTML, CSS, canvas and HUD.
+
+## Phase 2 - Core Gameplay
+Player movement, energy charges, recharge and target waves.
+
+## Phase 3 - Level Development
+Level 1 introduction and Level 2 moving barriers.
+
+## Phase 4 - Game Systems
+Timer, score, collision, pause and win/lose states.
+
+## Phase 5 - Finalization
+Restart, testing, responsive design and documentation.
+
+The project is designed as a small two-level browser game.

@@ -1,0 +1,145 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #101827;
+  color: #f4f7fb;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+header h1 {
+  color: #75e6ff;
+  margin-bottom: 5px;
+}
+
+header p, .instructions {
+  color: #b8c5d6;
+}
+
+main {
+  width: min(960px, 100%);
+  margin: 20px auto;
+  position: relative;
+}
+
+.hud {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.hud div, .energy-panel {
+  background: #1d2b40;
+  border: 1px solid #344c68;
+  border-radius: 9px;
+  padding: 12px 6px;
+}
+
+.hud strong {
+  display: block;
+  color: #75e6ff;
+  margin-top: 5px;
+}
+
+.energy-panel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.bar {
+  height: 12px;
+  flex: 1;
+  background: #0b1220;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#energyFill {
+  height: 100%;
+  width: 100%;
+  background: #57e6b1;
+  transition: width .2s;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #142338;
+  border: 2px solid #42617e;
+  border-radius: 10px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+button {
+  padding: 11px 19px;
+  border: 0;
+  border-radius: 7px;
+  background: #1685a5;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #20a7c9;
+}
+
+button:focus-visible {
+  outline: 3px solid #ffe58a;
+  outline-offset: 3px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #080f1ddd;
+  border-radius: 10px;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.message {
+  background: #243750;
+  border: 1px solid #75e6ff;
+  border-radius: 12px;
+  padding: 25px;
+  width: min(390px, 90%);
+}
+
+.message h2 {
+  color: #75e6ff;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 8px;
+  }
+
+  .hud {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .energy-panel {
+    flex-wrap: wrap;
+  }
+}

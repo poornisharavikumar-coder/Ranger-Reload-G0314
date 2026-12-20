@@ -1,0 +1,26 @@
+﻿# Ranger Reload - G0314
+
+A two-level 2D HTML5 Canvas arcade game about managing energy charges and clearing waves of glowing targets.
+
+## Controls
+- Arrow keys / WASD: Move
+- Space: Send an energy pulse
+- R: Recharge energy
+- P: Pause or resume
+
+## Features
+- Two playable levels
+- Limited energy charges and recharge
+- Target waves
+- Moving barriers in Level 2
+- Score and countdown HUD
+- Restart and win/lose states
+
+## Run
+Open index.html with Visual Studio Code Live Server.
+
+## Technologies
+HTML5, CSS3, JavaScript, Canvas API, Git and GitHub.
+
+## Project ID
+G0314
