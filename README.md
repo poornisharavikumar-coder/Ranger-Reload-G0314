@@ -36,3 +36,6 @@ Explain how energy pulses work.
 
 ## Phase 2: Explain scoring
 Document the scoring system.
+
+## Phase 3: Document level one
+Explain the first level objectives.
